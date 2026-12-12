@@ -1,0 +1,5 @@
+Lesson 21: Sampling basics 🎯
+I compared four ways of picking 100 students from a made-up population of 1,000. The library-only sample overestimated the mean score by 4.4 marks, because of who it left out.
+My takeaway: a sample is only as useful as the way you choose it.
+GitHub: [paste your folder link]
+#Statistics #DataScience #DataAnalytics #LearningInPublic
